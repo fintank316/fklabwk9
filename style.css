@@ -1,0 +1,30 @@
+/* Style the whole page */
+body {
+  font-family: Arial, sans-serif; /* Use a clean, easy-to-read font */
+  margin: 20px; /* Add space around the edges of the page */
+}
+
+/* Style for main and subheadings */
+h1, h2 {
+  color: #333; /* Dark gray color for text */
+}
+
+/* Style for links */
+a {
+  display: block; /* Make links appear on their own line */
+  margin: 20px 0; /* Add space above and below each link */
+  font-size: 20px; /* Make the text a bit bigger */
+  text-decoration: none; /* Remove underline from links */
+  color: #0077cc; /* Blue color for links */
+}
+
+/* When you hover over a link */
+a:hover {
+  text-decoration: underline; /* Add underline on hover */
+}
+
+/* Style for buttons */
+button {
+  margin: 5px; /* Add space around buttons */
+  padding: 5px 10px; /* Add space inside buttons */
+}

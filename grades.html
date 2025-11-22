@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subject Grades</title> <!-- Page title -->
+  <link rel="stylesheet" href="style.css"> <!-- Use shared styles -->
+</head>
+<body>
+  <h1>📚 Subject Grades Calculator</h1> <!-- Page heading -->
+  <a href="index.html">← Back to Menu</a> <!-- Link back to main menu -->
+
+  <!-- Ask how many subjects the user has -->
+  <label>Number of subjects: <input type="number" id="subjectCount" min="1"></label>
+  <button onclick="generateInputs()">Next</button>
+
+  <div id="marksInput"></div> <!-- Where input boxes will appear -->
+  <div id="results"></div> <!-- Where results will be shown -->
+
+  <script src="grades.js"></script> <!-- Link to the JavaScript file -->
+</body>
+</html>
